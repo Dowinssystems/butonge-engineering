@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Butonge Engineering Systems Limited's services, including plastic water tanks, LP gas equipment, HVAC, and industrial installations.">
+  <meta name="keywords" content="Engineering services, Butonge Engineering, HVAC, gas installation, mechanical installation, Kenya engineering solutions">
+  <title>Industries | Butonge Engineering Systems Limited</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="img/logo2.png" alt="Butonge Engineering Logo" width="150">
+        </a>
+  
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="clients.html">Clients</a></li>
+            <li><a href="contacts.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+  
+        <!-- Get a Quote Button -->
+        <a href="contacts.html" class="quote-btn">Get a Quote</a>
+  
+        <!-- Mobile Menu Icon -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+  </nav>
+
+<!-- Title Section -->
+<section class="title-section" style="background: url('img/industries.jpg') center/cover no-repeat;">
+    <div class="title-content">
+      <h1>Industries</h1>
+      <p>Delivering engineering excellence across multiple industries.</p>
+    </div>
+  </section>
+
+<!-- Industries Section -->
+<section class="industries-section">
+    <div class="container-industries">
+        <h2>Our Expertise Across Industries</h2>
+        <p>We provide cutting-edge engineering solutions tailored to meet the needs of various industries.</p>
+
+        <div class="industries-grid">
+            <!-- Water & Wastewater -->
+            <div class="industry-box" onclick="openPopup('water')">
+                <div class="icon"><i class="fas fa-tint"></i></div>
+                <h3>Water & Wastewater</h3>
+                <p>Engineering solutions for water treatment, distribution, and wastewater management.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Energy & Power -->
+            <div class="industry-box" onclick="openPopup('energy')">
+                <div class="icon"><i class="fas fa-bolt"></i></div>
+                <h3>Energy & Power</h3>
+                <p>From renewable energy to grid infrastructure, we provide efficient solutions.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Construction & Infrastructure -->
+            <div class="industry-box" onclick="openPopup('Construction')">
+                <div class="icon"><i class="fas fa-road"></i></div>
+                <h3>Construction & Infrastructure</h3>
+                <p>Structural engineering for roads, bridges, buildings, and industrial facilities.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Manufacturing -->
+            <div class="industry-box" onclick="openPopup('Manufacturing')">
+                <div class="icon"><i class="fas fa-industry"></i></div>
+                <h3>Manufacturing & Industrial Plants</h3>
+                <p>We optimize production processes and implement automation systems.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Oil, Gas & Petrochemicals -->
+            <div class="industry-box" onclick="openPopup('Oil')">
+                <div class="icon"><i class="fas fa-gas-pump"></i></div>
+                <h3>Oil, Gas & Petrochemicals</h3>
+                <p>Providing engineering solutions for petroleum storage and refining operations.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Automotive & Transportation -->
+            <div class="industry-box" onclick="openPopup('Automotive')">
+                <div class="icon"><i class="fas fa-car"></i></div>
+                <h3>Automotive & Transportation</h3>
+                <p>Innovative solutions for vehicle production, maintenance, and transportation.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+            
+            <!-- Agriculture & Food Processing -->
+            <div class="industry-box" onclick="openPopup('Agriculture')">
+                <div class="icon"><i class="fas fa-car"></i></div>
+                <h3>Agriculture & Food Processing</h3>
+                <p>Advanced engineering for irrigation, food processing, and packaging.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <!-- Healthcare & Pharmaceuticals -->
+            <div class="industry-box" onclick="openPopup('Healthcare')">
+                <div class="icon"><i class="fas fa-hospital"></i></div>
+                <h3>Healthcare & Pharmaceuticals</h3>
+                <p>Engineering solutions for medical facilities and pharmaceutical production.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Industry Details Popup -->
+<div id="industryPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <img id="popup-img" src="img/civil.jpg" alt="Industry Image" class="popup-header-img">
+        <h3 id="popup-title">Our Expertise Across Industries</h3>
+        <p id="popup-text">At Butonge Engineering We provide cutting-edge engineering solutions tailored to meet the needs of various industries.
+
+        </p>
+    </div>
+</div>
+
+
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <h2>Looking for Custom Engineering Solutions?</h2>
+    <p>Contact us today and let’s build something great together.</p>
+    <a href="contacts.html" class="cta-button">Get in Touch</a>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="footer-container">
+        <!-- Logo and Social Media Links -->
+        <div class="footer-column">
+            <img src="img/logo2.png" alt="Butonge Engineering Logo" class="footer-logo">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+   
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="industries.html">Industries</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="serviceplastic.html">Plastic Water Tanks</a></li>
+                <li><a href="servicelp.html">LP Gas Equipment & Accessories</a></li>
+                <li><a href="servicepetro.html">Petroleum Equipment Supplies</a></li>
+                <li><a href="servicemechanical.html">Electrical & Mechanical Installations</a></li>
+                <li><a href="servicehydro.html">Hydraulic & Pneumatic Systems</a></li>
+            </ul>
+        </div>
+
+
+        <!-- Footer -->
+        <div class="footer-column">
+            <h4>Contact Information</h4>
+            <p>Address: Tasia, Magic Square, 1st Floor</p>
+            <p>Phone: 0721582036 / 0733159600 / 0723044021</p>
+            <p class="contactt">Email: <a href="mailto:butongeltd@gmail.com">butongeltd@gmail.com</a></p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Butonge Engineering Systems Limited. All rights reserved.</p>
+        <p class="credits">
+            Created by <a href="https://www.dowinsinternational.com" target="_blank">Dowins International Consulting</a>
+        </p>
+    </div>
+    
+    <!-- Floating WhatsApp Chat Button -->
+<a href="https://wa.me/+254721582036" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

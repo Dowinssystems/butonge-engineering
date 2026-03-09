@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Butonge Engineering Systems Limited's services, including plastic water tanks, LP gas equipment, HVAC, and industrial installations.">
+  <meta name="keywords" content="Engineering services, Butonge Engineering, HVAC, gas installation, mechanical installation, Kenya engineering solutions">
+  <title>Clients | Butonge Engineering Systems Limited</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="img/logo2.png" alt="Butonge Engineering Logo" width="150">
+        </a>
+  
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="clients.html">Clients</a></li>
+            <li><a href="contacts.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+  
+        <!-- Get a Quote Button -->
+        <a href="contacts.html" class="quote-btn">Get a Quote</a>
+  
+        <!-- Mobile Menu Icon -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+  </nav>
+
+
+<!-- Title Section -->
+<section class="title-section" style="background: url('img/hero3.png') center/cover no-repeat;">
+    <div class="title-content">
+      <h1>Our Clients</h1>
+      <p>We serve a wide range of clientelle from across multiple industries.</p>
+    </div>
+  </section>
+
+<!-- Clients Section -->
+<section class="clients-section">
+    <div class="body-container">
+        <h2>Our Clients</h2>
+        <div class="clients-grid">
+            <a href="https://rubiskenya.com/" target="_blank" class="client-box"> 
+                <img src="img/rubis.jpg" alt="Client 1">
+            </a>
+            <a href="https://www.mygasheating.com/home" target="_blank" class="client-box">
+                <img src="img/client2.jpg" alt="Client 2">
+            </a>
+            <a href="https://olaenergy.com/" target="_blank" class="client-box">
+                <img src="img/client3.jpg" alt="Client 3">
+            </a>
+            <a href="https://abeengineers.com/" target="_blank" class="client-box">
+                <img src="img/client4.jpg" alt="Client 4">
+            </a>
+            <a href="https://www.ramrodkenya.com/" target="_blank" class="client-box">
+                <img src="img/client5.jpg" alt="Client 5">
+            </a>
+        </div>
+    </div>
+    <div class="body-container">
+        <div class="clients-grid">
+            <a href="https://www.steelstone.co.ke/" class="client-box"> 
+                <img src="img/client6.png" alt="Client 1">
+            </a>
+            <a href="https://www.ramco-group.com/" target="_blank" class="client-box">
+                <img src="img/client7.jpg" alt="Client 2">
+            </a>
+            <a href="https://multienergy.co.ke/" target="_blank" class="client-box">
+                <img src="img/client8.jpg" alt="Client 3">
+            </a>
+            <a href="https://nationaloil.co.ke/" target="_blank" class="client-box">
+                <img src="img/client9.png" alt="Client 4">
+            </a>
+            <a href="http://www.relianceplastics.co.in/" target="_blank" class="client-box">
+                <img src="img/client10.jpg" alt="Client 5">
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-container">
+      <div class="testimonial-carousel">
+        <div class="testimonial-item">
+          <p>"Butonge Engineering provided us with exceptional service. Their professionalism and expertise are unmatched!"</p>
+          <h4>- Kenol Kobil</h4>
+        </div>
+        <div class="testimonial-item">
+          <p>"Our LP gas equipment was installed seamlessly thanks to Butonge's efficient team. Highly recommend them!"</p>
+          <h4>- Mygas Ltd</h4>
+        </div>
+        <div class="testimonial-item">
+          <p>"They exceeded our expectations with their HVAC solutions. Great experience working with them!"</p>
+          <h4>- Steelstone Kenya Ltd</h4>
+        </div>
+        <div class="testimonial-item">
+          <p>"Reliable and timely service. Butonge Engineering is our go-to partner for all engineering solutions!"</p>
+          <h4>- National Oil Kenya</h4>
+        </div>
+        <div class="testimonial-item">
+          <p>"Top-notch quality and customer service. We trust them for all our petroleum equipment needs!"</p>
+          <h4>- Reliance Plastics</h4>
+        </div>
+      </div>
+      <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+      <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+  </section>
+
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <h2>Looking for Custom Engineering Solutions?</h2>
+    <p>Contact us today and let’s build something great together.</p>
+    <a href="contacts.html" class="cta-button">Get in Touch</a>
+</section>
+
+
+<!-- Contact Form -->
+<div class="container">
+<div class="contact-form-wrapper">
+    <form id="contact-form" action="#" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+
+
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="footer-container">
+        <!-- Logo and Social Media Links -->
+        <div class="footer-column">
+            <img src="img/logo2.png" alt="Butonge Engineering Logo" class="footer-logo">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+   
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="industries.html">Industries</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="serviceplastic.html">Plastic Water Tanks</a></li>
+                <li><a href="servicelp.html">LP Gas Equipment & Accessories</a></li>
+                <li><a href="servicepetro.html">Petroleum Equipment Supplies</a></li>
+                <li><a href="servicemechanical.html">Electrical & Mechanical Installations</a></li>
+                <li><a href="servicehydro.html">Hydraulic & Pneumatic Systems</a></li>
+            </ul>
+        </div>
+
+
+        <!-- Footer -->
+        <div class="footer-column">
+            <h4>Contact Information</h4>
+            <p>Address: Tasia, Magic Square, 1st Floor</p>
+            <p>Phone: 0721582036 / 0733159600 / 0723044021</p>
+            <p class="contactt">Email: <a href="mailto:butongeltd@gmail.com">butongeltd@gmail.com</a></p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Butonge Engineering Systems Limited. All rights reserved.</p>
+        <p class="credits">
+            Created by <a href="https://www.dowinsinternational.com" target="_blank">Dowins International Consulting</a>
+        </p>
+    </div>
+    
+    <!-- Floating WhatsApp Chat Button -->
+<a href="https://wa.me/+254721582036" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
